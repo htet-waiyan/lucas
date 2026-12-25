@@ -2,3 +2,4 @@ sqlglot==30.38.0
 pytest
 psycopg[binary]==3.3.10
 numpy==2.5.5
+torch==2.16.0

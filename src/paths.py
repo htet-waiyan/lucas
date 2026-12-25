@@ -16,3 +16,6 @@ COUNT_STATUS_DIR = BASELINE_DIR / "count_status"
 EXPLAIN_DIR = BASELINE_DIR / "explain"
 PLANS_DIR = BASELINE_DIR / "pg_plans"
 RESULTS_DIR = BASELINE_DIR / "results"
+
+# trained models (python -m src.estimator.model.train)
+MODELS_DIR = ROOT / "models"

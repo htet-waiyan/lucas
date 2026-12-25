@@ -8,7 +8,7 @@ _Created: 3 Dec 2026. Uses PostgreSQL 18.6. Checked against both repositories' R
 
 **Time:** about 1 to 2 hours, mostly waiting for the download and the load.
 
-**Quick way (scripts, added 24 Dec 2026):** the steps below are now scripted. From `aiml589_project/`:
+**Quick way (scripts, added 24 Dec 2026):** the steps below are now scripted. From `lucas/`:
 
 ```sh
 scripts/download_job.sh      # Step 2: JOB queries -> data/join_order_benchmark/
@@ -26,7 +26,7 @@ Keep the data **outside** any Git repository (it is several GB).
 
 ```sh
 mkdir -p ~/job_data/csv          # IMDb CSV files
-cd ~/Developer/Workspace/vuw_ai/research_project/aiml589_project
+cd ~/Developer/Workspace/vuw_ai/research_project/lucas
 ```
 
 ---
@@ -77,7 +77,7 @@ ls csv                                                      # 21 .csv files
 
 ```sh
 createdb imdb
-psql -d imdb -f ~/Developer/Workspace/vuw_ai/research_project/aiml589_project/join-order-benchmark/schema.sql
+psql -d imdb -f ~/Developer/Workspace/vuw_ai/research_project/lucas/join-order-benchmark/schema.sql
 psql -d imdb -c '\dt'            # should list 21 tables
 ```
 
@@ -87,7 +87,7 @@ psql -d imdb -c '\dt'            # should list 21 tables
 
 The files use a backslash (`\`) as the escape character, so the `escape '\'` option is needed.
 
-Save this as `load_imdb.sh` in `aiml589_project/`:
+Save this as `load_imdb.sh` in `lucas/`:
 
 ```sh
 #!/bin/zsh

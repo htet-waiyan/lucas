@@ -10,6 +10,7 @@ data/join_order_benchmark/
 # Generated: scripts/generate_training_data.sh
 # (join_graph.json, feature_spec.json and sample_ids.json ARE tracked: they fix the model inputs)
 data/synthetic_query/*.jsonl
+data/synthetic_query/dataset.npz
 data/synthetic_query/*.log
 data/synthetic_query/value_pools.json
 
@@ -22,3 +23,6 @@ baseline/logs/
 
 # Backups of slow-to-rebuild data (keep a copy outside git)
 backups/
+
+# Trained models: python -m src.estimator.model.train
+models/

@@ -57,7 +57,7 @@ EXPLAIN (FORMAT JSON) <contents of 1a.sql>
 
 Save the result **as it is** to `baseline/pg_plans/1a.json`. Do not pick out parts yet.
 
-To try 1a by hand (from `aiml589_project/`):
+To try 1a by hand (from `lucas/`):
 
 ```sh
 mkdir -p baseline/pg_plans
