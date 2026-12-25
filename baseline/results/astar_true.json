@@ -1,0 +1,3397 @@
+{
+ "_meta": {
+  "method": "astar",
+  "source": "true",
+  "date": "2026-12-20 21:24:06",
+  "queries": 111,
+  "skipped": [
+   "29a",
+   "29c"
+  ],
+  "total_seconds": 0.306
+ },
+ "1a": {
+  "plan": [
+   [
+    [
+     [
+      "mi_idx",
+      "it"
+     ],
+     "mc"
+    ],
+    "ct"
+   ],
+   "t"
+  ],
+  "c_out_search": 681,
+  "seconds": 4.958297358825803e-05,
+  "tables": 5,
+  "expanded": 5,
+  "created": 13
+ },
+ "1b": {
+  "plan": [
+   [
+    "mc",
+    [
+     [
+      "mi_idx",
+      "it"
+     ],
+     "t"
+    ]
+   ],
+   "ct"
+  ],
+  "c_out_search": 83,
+  "seconds": 3.2584008295089006e-05,
+  "tables": 5,
+  "expanded": 4,
+  "created": 12
+ },
+ "1c": {
+  "plan": [
+   [
+    "mc",
+    [
+     [
+      "mi_idx",
+      "it"
+     ],
+     "t"
+    ]
+   ],
+   "ct"
+  ],
+  "c_out_search": 268,
+  "seconds": 2.8082984499633312e-05,
+  "tables": 5,
+  "expanded": 4,
+  "created": 12
+ },
+ "1d": {
+  "plan": [
+   [
+    "mc",
+    [
+     [
+      "mi_idx",
+      "it"
+     ],
+     "t"
+    ]
+   ],
+   "ct"
+  ],
+  "c_out_search": 98,
+  "seconds": 2.6291992980986834e-05,
+  "tables": 5,
+  "expanded": 4,
+  "created": 12
+ },
+ "2a": {
+  "plan": [
+   [
+    [
+     "mc",
+     "cn"
+    ],
+    [
+     "k",
+     "mk"
+    ]
+   ],
+   "t"
+  ],
+  "c_out_search": 205640,
+  "seconds": 4.358298610895872e-05,
+  "tables": 5,
+  "expanded": 7,
+  "created": 17
+ },
+ "2b": {
+  "plan": [
+   [
+    [
+     "mc",
+     "cn"
+    ],
+    [
+     "k",
+     "mk"
+    ]
+   ],
+   "t"
+  ],
+  "c_out_search": 108706,
+  "seconds": 3.504200140014291e-05,
+  "tables": 5,
+  "expanded": 6,
+  "created": 17
+ },
+ "2c": {
+  "plan": [
+   [
+    "k",
+    [
+     [
+      "mc",
+      "cn"
+     ],
+     "mk"
+    ]
+   ],
+   "t"
+  ],
+  "c_out_search": 4,
+  "seconds": 3.095803549513221e-05,
+  "tables": 5,
+  "expanded": 5,
+  "created": 13
+ },
+ "2d": {
+  "plan": [
+   [
+    "mc",
+    [
+     [
+      "k",
+      "mk"
+     ],
+     "t"
+    ]
+   ],
+   "cn"
+  ],
+  "c_out_search": 300548,
+  "seconds": 2.9375019948929548e-05,
+  "tables": 5,
+  "expanded": 5,
+  "created": 13
+ },
+ "3a": {
+  "plan": [
+   [
+    "mi",
+    [
+     "k",
+     "mk"
+    ]
+   ],
+   "t"
+  ],
+  "c_out_search": 14923,
+  "seconds": 2.2249994799494743e-05,
+  "tables": 4,
+  "expanded": 3,
+  "created": 8
+ },
+ "3b": {
+  "plan": [
+   "k",
+   [
+    [
+     "mi",
+     "t"
+    ],
+    "mk"
+   ]
+  ],
+  "c_out_search": 1152,
+  "seconds": 1.858297036960721e-05,
+  "tables": 4,
+  "expanded": 3,
+  "created": 7
+ },
+ "3c": {
+  "plan": [
+   "mi",
+   [
+    [
+     "k",
+     "mk"
+    ],
+    "t"
+   ]
+  ],
+  "c_out_search": 28075,
+  "seconds": 1.7833022866398096e-05,
+  "tables": 4,
+  "expanded": 3,
+  "created": 8
+ },
+ "4a": {
+  "plan": [
+   [
+    "mi_idx",
+    [
+     [
+      "k",
+      "mk"
+     ],
+     "t"
+    ]
+   ],
+   "it"
+  ],
+  "c_out_search": 17069,
+  "seconds": 2.8083042707294226e-05,
+  "tables": 5,
+  "expanded": 4,
+  "created": 12
+ },
+ "4b": {
+  "plan": [
+   "k",
+   [
+    [
+     [
+      "mi_idx",
+      "it"
+     ],
+     "t"
+    ],
+    "mk"
+   ]
+  ],
+  "c_out_search": 1453,
+  "seconds": 3.10409814119339e-05,
+  "tables": 5,
+  "expanded": 5,
+  "created": 14
+ },
+ "4c": {
+  "plan": [
+   [
+    "mi_idx",
+    [
+     [
+      "k",
+      "mk"
+     ],
+     "t"
+    ]
+   ],
+   "it"
+  ],
+  "c_out_search": 34125,
+  "seconds": 2.8958020266145468e-05,
+  "tables": 5,
+  "expanded": 5,
+  "created": 13
+ },
+ "5a": {
+  "plan": [
+   [
+    "mi",
+    [
+     [
+      "mc",
+      "ct"
+     ],
+     "t"
+    ]
+   ],
+   "it"
+  ],
+  "c_out_search": 0,
+  "seconds": 3.483303589746356e-05,
+  "tables": 5,
+  "expanded": 6,
+  "created": 13
+ },
+ "5b": {
+  "plan": [
+   [
+    [
+     "mi",
+     [
+      "mc",
+      "t"
+     ]
+    ],
+    "ct"
+   ],
+   "it"
+  ],
+  "c_out_search": 0,
+  "seconds": 3.99160198867321e-05,
+  "tables": 5,
+  "expanded": 9,
+  "created": 16
+ },
+ "5c": {
+  "plan": [
+   [
+    [
+     "mi",
+     [
+      "mc",
+      "ct"
+     ]
+    ],
+    "t"
+   ],
+   "it"
+  ],
+  "c_out_search": 2827,
+  "seconds": 2.9333052225410938e-05,
+  "tables": 5,
+  "expanded": 5,
+  "created": 13
+ },
+ "6a": {
+  "plan": [
+   [
+    [
+     "ci",
+     "n"
+    ],
+    [
+     "k",
+     "mk"
+    ]
+   ],
+   "t"
+  ],
+  "c_out_search": 512,
+  "seconds": 4.087499110028148e-05,
+  "tables": 5,
+  "expanded": 6,
+  "created": 17
+ },
+ "6b": {
+  "plan": [
+   "k",
+   [
+    [
+     [
+      "ci",
+      "n"
+     ],
+     "t"
+    ],
+    "mk"
+   ]
+  ],
+  "c_out_search": 519,
+  "seconds": 2.5874993298202753e-05,
+  "tables": 5,
+  "expanded": 4,
+  "created": 12
+ },
+ "6c": {
+  "plan": [
+   [
+    "ci",
+    [
+     [
+      "k",
+      "mk"
+     ],
+     "t"
+    ]
+   ],
+   "n"
+  ],
+  "c_out_search": 51,
+  "seconds": 2.5499961338937283e-05,
+  "tables": 5,
+  "expanded": 4,
+  "created": 12
+ },
+ "6d": {
+  "plan": [
+   "k",
+   [
+    [
+     [
+      "ci",
+      "n"
+     ],
+     "t"
+    ],
+    "mk"
+   ]
+  ],
+  "c_out_search": 6082,
+  "seconds": 2.5500019546598196e-05,
+  "tables": 5,
+  "expanded": 4,
+  "created": 12
+ },
+ "6e": {
+  "plan": [
+   [
+    [
+     "ci",
+     "n"
+    ],
+    [
+     "k",
+     "mk"
+    ]
+   ],
+   "t"
+  ],
+  "c_out_search": 512,
+  "seconds": 3.2584008295089006e-05,
+  "tables": 5,
+  "expanded": 6,
+  "created": 17
+ },
+ "6f": {
+  "plan": [
+   [
+    "ci",
+    [
+     [
+      "k",
+      "mk"
+     ],
+     "t"
+    ]
+   ],
+   "n"
+  ],
+  "c_out_search": 1620667,
+  "seconds": 2.5250017642974854e-05,
+  "tables": 5,
+  "expanded": 4,
+  "created": 12
+ },
+ "7a": {
+  "plan": [
+   [
+    [
+     "lt",
+     [
+      [
+       [
+        [
+         "pi",
+         "n"
+        ],
+        "ci"
+       ],
+       "ml"
+      ],
+      "t"
+     ]
+    ],
+    "it"
+   ],
+   "an"
+  ],
+  "c_out_search": 3145,
+  "seconds": 0.0001824999926611781,
+  "tables": 8,
+  "expanded": 18,
+  "created": 81
+ },
+ "7b": {
+  "plan": [
+   [
+    "lt",
+    [
+     "ml",
+     [
+      [
+       [
+        [
+         "pi",
+         "n"
+        ],
+        "it"
+       ],
+       "ci"
+      ],
+      "t"
+     ]
+    ]
+   ],
+   "an"
+  ],
+  "c_out_search": 351,
+  "seconds": 0.000164708006195724,
+  "tables": 8,
+  "expanded": 17,
+  "created": 78
+ },
+ "7c": {
+  "plan": [
+   [
+    [
+     [
+      [
+       "pi",
+       "n"
+      ],
+      "it"
+     ],
+     "ci"
+    ],
+    [
+     "lt",
+     [
+      "ml",
+      "t"
+     ]
+    ]
+   ],
+   "an"
+  ],
+  "c_out_search": 1085859,
+  "seconds": 0.0005908749881200492,
+  "tables": 8,
+  "expanded": 55,
+  "created": 198
+ },
+ "8a": {
+  "plan": [
+   [
+    [
+     [
+      [
+       [
+        "n1",
+        "ci"
+       ],
+       "mc"
+      ],
+      "rt"
+     ],
+     "cn"
+    ],
+    "t"
+   ],
+   "an1"
+  ],
+  "c_out_search": 1306,
+  "seconds": 6.766704609617591e-05,
+  "tables": 7,
+  "expanded": 8,
+  "created": 25
+ },
+ "8b": {
+  "plan": [
+   [
+    [
+     [
+      "ci",
+      [
+       [
+        "mc",
+        "t"
+       ],
+       "cn"
+      ]
+     ],
+     "n"
+    ],
+    "rt"
+   ],
+   "an"
+  ],
+  "c_out_search": 126,
+  "seconds": 7.454195292666554e-05,
+  "tables": 7,
+  "expanded": 10,
+  "created": 33
+ },
+ "8c": {
+  "plan": [
+   [
+    "n1",
+    "a1"
+   ],
+   [
+    [
+     "ci",
+     "rt"
+    ],
+    [
+     [
+      "mc",
+      "cn"
+     ],
+     "t"
+    ]
+   ]
+  ],
+  "c_out_search": 10396151,
+  "seconds": 0.00022879202151671052,
+  "tables": 7,
+  "expanded": 36,
+  "created": 79
+ },
+ "8d": {
+  "plan": [
+   [
+    "mc",
+    [
+     "n1",
+     [
+      [
+       [
+        "ci",
+        "rt"
+       ],
+       "an1"
+      ],
+      "t"
+     ]
+    ]
+   ],
+   "cn"
+  ],
+  "c_out_search": 2009125,
+  "seconds": 0.00018612499115988612,
+  "tables": 7,
+  "expanded": 27,
+  "created": 64
+ },
+ "9a": {
+  "plan": [
+   [
+    [
+     [
+      [
+       "mc",
+       [
+        [
+         "ci",
+         "n"
+        ],
+        "t"
+       ]
+      ],
+      "chn"
+     ],
+     "cn"
+    ],
+    "rt"
+   ],
+   "an"
+  ],
+  "c_out_search": 1638,
+  "seconds": 0.0001977919600903988,
+  "tables": 8,
+  "expanded": 29,
+  "created": 65
+ },
+ "9b": {
+  "plan": [
+   [
+    [
+     [
+      [
+       [
+        [
+         "ci",
+         "n"
+        ],
+        "mc"
+       ],
+       "t"
+      ],
+      "cn"
+     ],
+     "rt"
+    ],
+    "chn"
+   ],
+   "an"
+  ],
+  "c_out_search": 701,
+  "seconds": 0.00014537503011524677,
+  "tables": 8,
+  "expanded": 22,
+  "created": 51
+ },
+ "9c": {
+  "plan": [
+   [
+    [
+     [
+      [
+       [
+        [
+         "ci",
+         "n"
+        ],
+        "chn"
+       ],
+       "mc"
+      ],
+      "cn"
+     ],
+     "t"
+    ],
+    "rt"
+   ],
+   "an"
+  ],
+  "c_out_search": 46276,
+  "seconds": 0.0002437079674564302,
+  "tables": 8,
+  "expanded": 37,
+  "created": 86
+ },
+ "9d": {
+  "plan": [
+   [
+    [
+     [
+      [
+       [
+        [
+         "ci",
+         "rt"
+        ],
+        "mc"
+       ],
+       "cn"
+      ],
+      "chn"
+     ],
+     "n"
+    ],
+    "t"
+   ],
+   "an"
+  ],
+  "c_out_search": 1943618,
+  "seconds": 0.0004736249684356153,
+  "tables": 8,
+  "expanded": 69,
+  "created": 158
+ },
+ "10a": {
+  "plan": [
+   [
+    [
+     [
+      [
+       "ci",
+       [
+        "mc",
+        "cn"
+       ]
+      ],
+      "t"
+     ],
+     "rt"
+    ],
+    "chn"
+   ],
+   "ct"
+  ],
+  "c_out_search": 9638,
+  "seconds": 8.08749464340508e-05,
+  "tables": 7,
+  "expanded": 11,
+  "created": 31
+ },
+ "10b": {
+  "plan": [
+   [
+    [
+     [
+      "mc",
+      [
+       [
+        "ci",
+        "rt"
+       ],
+       "t"
+      ]
+     ],
+     "ct"
+    ],
+    "cn"
+   ],
+   "chn"
+  ],
+  "c_out_search": 13,
+  "seconds": 6.012496305629611e-05,
+  "tables": 7,
+  "expanded": 11,
+  "created": 26
+ },
+ "10c": {
+  "plan": [
+   [
+    [
+     [
+      "mc",
+      [
+       [
+        "ci",
+        "chn"
+       ],
+       "t"
+      ]
+     ],
+     "cn"
+    ],
+    "ct"
+   ],
+   "rt"
+  ],
+  "c_out_search": 80,
+  "seconds": 7.262500002980232e-05,
+  "tables": 7,
+  "expanded": 13,
+  "created": 35
+ },
+ "11a": {
+  "plan": [
+   [
+    [
+     "mc",
+     [
+      [
+       "lt",
+       [
+        "ml",
+        [
+         "k",
+         "mk"
+        ]
+       ]
+      ],
+      "t"
+     ]
+    ],
+    "cn"
+   ],
+   "ct"
+  ],
+  "c_out_search": 12491,
+  "seconds": 0.00018437503604218364,
+  "tables": 8,
+  "expanded": 21,
+  "created": 85
+ },
+ "11b": {
+  "plan": [
+   "lt",
+   [
+    [
+     [
+      [
+       "mc",
+       [
+        "k",
+        [
+         "mk",
+         "t"
+        ]
+       ]
+      ],
+      "cn"
+     ],
+     "ct"
+    ],
+    "ml"
+   ]
+  ],
+  "c_out_search": 99,
+  "seconds": 0.0002254159771837294,
+  "tables": 8,
+  "expanded": 28,
+  "created": 97
+ },
+ "11c": {
+  "plan": [
+   [
+    [
+     "mc",
+     "cn"
+    ],
+    [
+     [
+      "lt",
+      [
+       "ml",
+       [
+        "k",
+        "mk"
+       ]
+      ]
+     ],
+     "t"
+    ]
+   ],
+   "ct"
+  ],
+  "c_out_search": 79568,
+  "seconds": 0.00035316700814291835,
+  "tables": 8,
+  "expanded": 44,
+  "created": 153
+ },
+ "11d": {
+  "plan": [
+   [
+    [
+     "mc",
+     [
+      [
+       "lt",
+       [
+        "ml",
+        [
+         "k",
+         "mk"
+        ]
+       ]
+      ],
+      "t"
+     ]
+    ],
+    "ct"
+   ],
+   "cn"
+  ],
+  "c_out_search": 97108,
+  "seconds": 0.00016675004735589027,
+  "tables": 8,
+  "expanded": 22,
+  "created": 77
+ },
+ "12a": {
+  "plan": [
+   [
+    [
+     [
+      "mc",
+      [
+       [
+        "mi",
+        [
+         "mi_idx",
+         "t"
+        ]
+       ],
+       "it2"
+      ]
+     ],
+     "cn"
+    ],
+    "ct"
+   ],
+   "it1"
+  ],
+  "c_out_search": 16781,
+  "seconds": 0.0001401670160703361,
+  "tables": 8,
+  "expanded": 16,
+  "created": 65
+ },
+ "12b": {
+  "plan": [
+   [
+    [
+     "mc",
+     [
+      [
+       "mi",
+       [
+        [
+         "mi_idx",
+         "it2"
+        ],
+        "t"
+       ]
+      ],
+      "it1"
+     ]
+    ],
+    "cn"
+   ],
+   "ct"
+  ],
+  "c_out_search": 288,
+  "seconds": 0.00013062497600913048,
+  "tables": 8,
+  "expanded": 15,
+  "created": 60
+ },
+ "12c": {
+  "plan": [
+   [
+    [
+     [
+      "mc",
+      [
+       [
+        [
+         "mi",
+         "mi_idx"
+        ],
+        "t"
+       ],
+       "it2"
+      ]
+     ],
+     "cn"
+    ],
+    "ct"
+   ],
+   "it1"
+  ],
+  "c_out_search": 133285,
+  "seconds": 0.00014354096492752433,
+  "tables": 8,
+  "expanded": 16,
+  "created": 69
+ },
+ "13a": {
+  "plan": [
+   [
+    "mi",
+    [
+     [
+      "miidx",
+      [
+       "kt",
+       [
+        [
+         [
+          "mc",
+          "cn"
+         ],
+         "ct"
+        ],
+        "t"
+       ]
+      ]
+     ],
+     "it"
+    ]
+   ],
+   "it2"
+  ],
+  "c_out_search": 1016919,
+  "seconds": 0.00030833296477794647,
+  "tables": 9,
+  "expanded": 30,
+  "created": 142
+ },
+ "13b": {
+  "plan": [
+   [
+    "mi",
+    [
+     [
+      [
+       "mc",
+       [
+        [
+         "miidx",
+         [
+          "kt",
+          "t"
+         ]
+        ],
+        "it"
+       ]
+      ],
+      "ct"
+     ],
+     "cn"
+    ]
+   ],
+   "it2"
+  ],
+  "c_out_search": 3740,
+  "seconds": 0.0002555839600972831,
+  "tables": 9,
+  "expanded": 26,
+  "created": 112
+ },
+ "13c": {
+  "plan": [
+   [
+    "mi",
+    [
+     [
+      [
+       "mc",
+       [
+        [
+         "miidx",
+         [
+          "kt",
+          "t"
+         ]
+        ],
+        "it"
+       ]
+      ],
+      "ct"
+     ],
+     "cn"
+    ]
+   ],
+   "it2"
+  ],
+  "c_out_search": 617,
+  "seconds": 0.0002413749461993575,
+  "tables": 9,
+  "expanded": 25,
+  "created": 112
+ },
+ "13d": {
+  "plan": [
+   [
+    "mi",
+    "it2"
+   ],
+   [
+    [
+     [
+      "mc",
+      [
+       "kt",
+       [
+        [
+         "miidx",
+         "it"
+        ],
+        "t"
+       ]
+      ]
+     ],
+     "cn"
+    ],
+    "ct"
+   ]
+  ],
+  "c_out_search": 5962455,
+  "seconds": 0.001118374988436699,
+  "tables": 9,
+  "expanded": 110,
+  "created": 389
+ },
+ "14a": {
+  "plan": [
+   [
+    [
+     "mi_idx",
+     [
+      "kt",
+      [
+       "mi",
+       [
+        [
+         "k",
+         "mk"
+        ],
+        "t"
+       ]
+      ]
+     ]
+    ],
+    "it2"
+   ],
+   "it1"
+  ],
+  "c_out_search": 47172,
+  "seconds": 0.00013558304635807872,
+  "tables": 8,
+  "expanded": 17,
+  "created": 50
+ },
+ "14b": {
+  "plan": [
+   [
+    [
+     "mi",
+     [
+      "k",
+      [
+       [
+        "kt",
+        [
+         "mi_idx",
+         "t"
+        ]
+       ],
+       "mk"
+      ]
+     ]
+    ],
+    "it1"
+   ],
+   "it2"
+  ],
+  "c_out_search": 87,
+  "seconds": 0.00010270799975842237,
+  "tables": 8,
+  "expanded": 12,
+  "created": 43
+ },
+ "14c": {
+  "plan": [
+   [
+    "mi_idx",
+    [
+     [
+      "kt",
+      [
+       "mi",
+       [
+        [
+         "k",
+         "mk"
+        ],
+        "t"
+       ]
+      ]
+     ],
+     "it1"
+    ]
+   ],
+   "it2"
+  ],
+  "c_out_search": 82012,
+  "seconds": 0.00012608402175828815,
+  "tables": 8,
+  "expanded": 17,
+  "created": 54
+ },
+ "15a": {
+  "plan": [
+   "k",
+   [
+    [
+     [
+      [
+       [
+        [
+         "mc",
+         [
+          "mi",
+          "at"
+         ]
+        ],
+        "t"
+       ],
+       "cn"
+      ],
+      "it1"
+     ],
+     "ct"
+    ],
+    "mk"
+   ]
+  ],
+  "c_out_search": 1078,
+  "seconds": 0.00032424996607005596,
+  "tables": 9,
+  "expanded": 32,
+  "created": 116
+ },
+ "15b": {
+  "plan": [
+   "k",
+   [
+    [
+     [
+      [
+       [
+        [
+         "mc",
+         [
+          "mi",
+          "at"
+         ]
+        ],
+        "cn"
+       ],
+       "it1"
+      ],
+      "t"
+     ],
+     "ct"
+    ],
+    "mk"
+   ]
+  ],
+  "c_out_search": 278,
+  "seconds": 0.00020725000649690628,
+  "tables": 9,
+  "expanded": 21,
+  "created": 79
+ },
+ "15c": {
+  "plan": [
+   "k",
+   [
+    [
+     [
+      [
+       "mc",
+       [
+        [
+         [
+          "mi",
+          "at"
+         ],
+         "it1"
+        ],
+        "t"
+       ]
+      ],
+      "cn"
+     ],
+     "ct"
+    ],
+    "mk"
+   ]
+  ],
+  "c_out_search": 5870,
+  "seconds": 0.0004236249951645732,
+  "tables": 9,
+  "expanded": 41,
+  "created": 168
+ },
+ "15d": {
+  "plan": [
+   "k",
+   [
+    [
+     [
+      [
+       "mc",
+       [
+        [
+         [
+          "mi",
+          "at"
+         ],
+         "it1"
+        ],
+        "t"
+       ]
+      ],
+      "cn"
+     ],
+     "ct"
+    ],
+    "mk"
+   ]
+  ],
+  "c_out_search": 28538,
+  "seconds": 0.000366708030924201,
+  "tables": 9,
+  "expanded": 34,
+  "created": 149
+ },
+ "16a": {
+  "plan": [
+   [
+    [
+     "ci",
+     [
+      [
+       "mc",
+       [
+        "k",
+        [
+         "mk",
+         "t"
+        ]
+       ]
+      ],
+      "cn"
+     ]
+    ],
+    "n"
+   ],
+   "an"
+  ],
+  "c_out_search": 16911,
+  "seconds": 8.333299774676561e-05,
+  "tables": 8,
+  "expanded": 7,
+  "created": 39
+ },
+ "16b": {
+  "plan": [
+   [
+    "ci",
+    [
+     [
+      "mc",
+      [
+       [
+        "k",
+        "mk"
+       ],
+       "t"
+      ]
+     ],
+     "cn"
+    ]
+   ],
+   [
+    "an",
+    "n"
+   ]
+  ],
+  "c_out_search": 7745038,
+  "seconds": 0.0005320839700289071,
+  "tables": 8,
+  "expanded": 52,
+  "created": 170
+ },
+ "16c": {
+  "plan": [
+   [
+    [
+     "ci",
+     [
+      [
+       "mc",
+       [
+        [
+         "k",
+         "mk"
+        ],
+        "t"
+       ]
+      ],
+      "cn"
+     ]
+    ],
+    "n"
+   ],
+   "an"
+  ],
+  "c_out_search": 831860,
+  "seconds": 0.00012395798694342375,
+  "tables": 8,
+  "expanded": 14,
+  "created": 64
+ },
+ "16d": {
+  "plan": [
+   [
+    [
+     "ci",
+     [
+      [
+       "mc",
+       [
+        [
+         "k",
+         "mk"
+        ],
+        "t"
+       ]
+      ],
+      "cn"
+     ]
+    ],
+    "n"
+   ],
+   "an"
+  ],
+  "c_out_search": 650653,
+  "seconds": 0.00012495799455791712,
+  "tables": 8,
+  "expanded": 15,
+  "created": 71
+ },
+ "17a": {
+  "plan": [
+   [
+    "mc",
+    [
+     [
+      "ci",
+      [
+       [
+        "k",
+        "mk"
+       ],
+       "t"
+      ]
+     ],
+     "n"
+    ]
+   ],
+   "cn"
+  ],
+  "c_out_search": 2176526,
+  "seconds": 0.0001222920254804194,
+  "tables": 7,
+  "expanded": 16,
+  "created": 59
+ },
+ "17b": {
+  "plan": [
+   [
+    "mc",
+    [
+     [
+      [
+       "ci",
+       "n"
+      ],
+      [
+       "k",
+       "mk"
+      ]
+     ],
+     "t"
+    ]
+   ],
+   "cn"
+  ],
+  "c_out_search": 428446,
+  "seconds": 9.716697968542576e-05,
+  "tables": 7,
+  "expanded": 13,
+  "created": 54
+ },
+ "17c": {
+  "plan": [
+   [
+    "mc",
+    [
+     [
+      [
+       "ci",
+       "n"
+      ],
+      [
+       "k",
+       "mk"
+      ]
+     ],
+     "t"
+    ]
+   ],
+   "cn"
+  ],
+  "c_out_search": 58676,
+  "seconds": 8.600001456215978e-05,
+  "tables": 7,
+  "expanded": 11,
+  "created": 49
+ },
+ "17d": {
+  "plan": [
+   [
+    "mc",
+    [
+     [
+      [
+       "ci",
+       "n"
+      ],
+      [
+       "k",
+       "mk"
+      ]
+     ],
+     "t"
+    ]
+   ],
+   "cn"
+  ],
+  "c_out_search": 117150,
+  "seconds": 7.458298932760954e-05,
+  "tables": 7,
+  "expanded": 10,
+  "created": 47
+ },
+ "17e": {
+  "plan": [
+   [
+    "ci",
+    [
+     [
+      "mc",
+      [
+       [
+        "k",
+        "mk"
+       ],
+       "t"
+      ]
+     ],
+     "cn"
+    ]
+   ],
+   "n"
+  ],
+  "c_out_search": 5965658,
+  "seconds": 0.00015054200775921345,
+  "tables": 7,
+  "expanded": 22,
+  "created": 72
+ },
+ "17f": {
+  "plan": [
+   [
+    "mc",
+    [
+     [
+      "ci",
+      [
+       [
+        "k",
+        "mk"
+       ],
+       "t"
+      ]
+     ],
+     "n"
+    ]
+   ],
+   "cn"
+  ],
+  "c_out_search": 3497807,
+  "seconds": 9.08339861780405e-05,
+  "tables": 7,
+  "expanded": 13,
+  "created": 46
+ },
+ "18a": {
+  "plan": [
+   [
+    [
+     "mi",
+     [
+      [
+       "mi_idx",
+       [
+        "ci",
+        "n"
+       ]
+      ],
+      "it2"
+     ]
+    ],
+    "it1"
+   ],
+   "t"
+  ],
+  "c_out_search": 103692,
+  "seconds": 8.962501306086779e-05,
+  "tables": 7,
+  "expanded": 10,
+  "created": 39
+ },
+ "18b": {
+  "plan": [
+   [
+    [
+     [
+      [
+       [
+        "mi",
+        "mi_idx"
+       ],
+       "it2"
+      ],
+      "ci"
+     ],
+     "n"
+    ],
+    "t"
+   ],
+   "it1"
+  ],
+  "c_out_search": 5556,
+  "seconds": 6.525003118440509e-05,
+  "tables": 7,
+  "expanded": 7,
+  "created": 28
+ },
+ "18c": {
+  "plan": [
+   [
+    [
+     [
+      [
+       [
+        "mi",
+        "ci"
+       ],
+       "n"
+      ],
+      "mi_idx"
+     ],
+     "it2"
+    ],
+    "it1"
+   ],
+   "t"
+  ],
+  "c_out_search": 315659,
+  "seconds": 0.00012812495697289705,
+  "tables": 7,
+  "expanded": 17,
+  "created": 52
+ },
+ "19a": {
+  "plan": [
+   [
+    "mi",
+    [
+     [
+      [
+       [
+        [
+         "mc",
+         [
+          [
+           "ci",
+           "n"
+          ],
+          "t"
+         ]
+        ],
+        "chn"
+       ],
+       "cn"
+      ],
+      "rt"
+     ],
+     "an"
+    ]
+   ],
+   "it"
+  ],
+  "c_out_search": 1587,
+  "seconds": 0.0007132079917937517,
+  "tables": 10,
+  "expanded": 79,
+  "created": 218
+ },
+ "19b": {
+  "plan": [
+   [
+    [
+     "mc",
+     [
+      [
+       [
+        [
+         "mi",
+         [
+          [
+           "ci",
+           "t"
+          ],
+          "n"
+         ]
+        ],
+        "rt"
+       ],
+       "it"
+      ],
+      "chn"
+     ]
+    ],
+    "cn"
+   ],
+   "an"
+  ],
+  "c_out_search": 97,
+  "seconds": 0.0006601250497624278,
+  "tables": 10,
+  "expanded": 60,
+  "created": 212
+ },
+ "19c": {
+  "plan": [
+   [
+    [
+     "mc",
+     [
+      [
+       [
+        [
+         [
+          "mi",
+          [
+           "ci",
+           "n"
+          ]
+         ],
+         "t"
+        ],
+        "chn"
+       ],
+       "rt"
+      ],
+      "it"
+     ]
+    ],
+    "cn"
+   ],
+   "an"
+  ],
+  "c_out_search": 32519,
+  "seconds": 0.0010800829622894526,
+  "tables": 10,
+  "expanded": 105,
+  "created": 293
+ },
+ "19d": {
+  "plan": [
+   [
+    "mi",
+    "it"
+   ],
+   [
+    [
+     [
+      [
+       [
+        "mc",
+        [
+         [
+          "ci",
+          "rt"
+         ],
+         "t"
+        ]
+       ],
+       "cn"
+      ],
+      "chn"
+     ],
+     "n"
+    ],
+    "an"
+   ]
+  ],
+  "c_out_search": 6096379,
+  "seconds": 0.004306000017095357,
+  "tables": 10,
+  "expanded": 332,
+  "created": 976
+ },
+ "20a": {
+  "plan": [
+   "k",
+   [
+    [
+     [
+      [
+       [
+        "kt",
+        [
+         [
+          [
+           "ci",
+           "chn"
+          ],
+          "cc"
+         ],
+         "t"
+        ]
+       ],
+       "cct1"
+      ],
+      "cct2"
+     ],
+     "n"
+    ],
+    "mk"
+   ]
+  ],
+  "c_out_search": 1987,
+  "seconds": 0.00038908299757167697,
+  "tables": 10,
+  "expanded": 40,
+  "created": 152
+ },
+ "20b": {
+  "plan": [
+   "k",
+   [
+    [
+     [
+      [
+       "kt",
+       [
+        [
+         [
+          [
+           "ci",
+           "n"
+          ],
+          "chn"
+         ],
+         "cc"
+        ],
+        "t"
+       ]
+      ],
+      "cct1"
+     ],
+     "cct2"
+    ],
+    "mk"
+   ]
+  ],
+  "c_out_search": 1237,
+  "seconds": 0.0005256659933365881,
+  "tables": 10,
+  "expanded": 58,
+  "created": 221
+ },
+ "20c": {
+  "plan": [
+   [
+    [
+     "ci",
+     [
+      [
+       [
+        "kt",
+        [
+         [
+          "cc",
+          [
+           "k",
+           "mk"
+          ]
+         ],
+         "t"
+        ]
+       ],
+       "cct1"
+      ],
+      "cct2"
+     ]
+    ],
+    "chn"
+   ],
+   "n"
+  ],
+  "c_out_search": 240210,
+  "seconds": 0.0005108330515213311,
+  "tables": 10,
+  "expanded": 48,
+  "created": 253
+ },
+ "21a": {
+  "plan": [
+   "mi",
+   [
+    [
+     [
+      "mc",
+      [
+       [
+        "lt",
+        [
+         "ml",
+         [
+          "k",
+          "mk"
+         ]
+        ]
+       ],
+       "t"
+      ]
+     ],
+     "cn"
+    ],
+    "ct"
+   ]
+  ],
+  "c_out_search": 13901,
+  "seconds": 0.00045300001511350274,
+  "tables": 9,
+  "expanded": 38,
+  "created": 199
+ },
+ "21b": {
+  "plan": [
+   [
+    [
+     "mc",
+     [
+      "k",
+      [
+       [
+        [
+         "lt",
+         [
+          "mi",
+          "ml"
+         ]
+        ],
+        "t"
+       ],
+       "mk"
+      ]
+     ]
+    ],
+    "cn"
+   ],
+   "ct"
+  ],
+  "c_out_search": 6246,
+  "seconds": 0.00019762502051889896,
+  "tables": 9,
+  "expanded": 17,
+  "created": 96
+ },
+ "21c": {
+  "plan": [
+   "mi",
+   [
+    [
+     [
+      "mc",
+      [
+       [
+        "lt",
+        [
+         "ml",
+         [
+          "k",
+          "mk"
+         ]
+        ]
+       ],
+       "t"
+      ]
+     ],
+     "cn"
+    ],
+    "ct"
+   ]
+  ],
+  "c_out_search": 14912,
+  "seconds": 0.00040687498403713107,
+  "tables": 9,
+  "expanded": 36,
+  "created": 183
+ },
+ "22a": {
+  "plan": [
+   [
+    [
+     "mc",
+     [
+      [
+       "kt",
+       [
+        [
+         "mi_idx",
+         [
+          "mi",
+          [
+           [
+            "k",
+            "mk"
+           ],
+           "t"
+          ]
+         ]
+        ],
+        "it2"
+       ]
+      ],
+      "it1"
+     ]
+    ],
+    "cn"
+   ],
+   "ct"
+  ],
+  "c_out_search": 67913,
+  "seconds": 0.0013685000012628734,
+  "tables": 11,
+  "expanded": 77,
+  "created": 328
+ },
+ "22b": {
+  "plan": [
+   [
+    [
+     "mi_idx",
+     [
+      "k",
+      [
+       [
+        "kt",
+        [
+         [
+          [
+           "mi",
+           [
+            "mc",
+            "t"
+           ]
+          ],
+          "cn"
+         ],
+         "it1"
+        ]
+       ],
+       "mk"
+      ]
+     ]
+    ],
+    "it2"
+   ],
+   "ct"
+  ],
+  "c_out_search": 5932,
+  "seconds": 0.0011704170028679073,
+  "tables": 11,
+  "expanded": 84,
+  "created": 350
+ },
+ "22c": {
+  "plan": [
+   [
+    [
+     "mc",
+     [
+      [
+       "mi_idx",
+       [
+        [
+         "kt",
+         [
+          "mi",
+          [
+           [
+            "k",
+            "mk"
+           ],
+           "t"
+          ]
+         ]
+        ],
+        "it1"
+       ]
+      ],
+      "it2"
+     ]
+    ],
+    "cn"
+   ],
+   "ct"
+  ],
+  "c_out_search": 148206,
+  "seconds": 0.000595790974330157,
+  "tables": 11,
+  "expanded": 48,
+  "created": 231
+ },
+ "22d": {
+  "plan": [
+   [
+    [
+     "mc",
+     [
+      [
+       "mi_idx",
+       [
+        [
+         "kt",
+         [
+          "mi",
+          [
+           [
+            "k",
+            "mk"
+           ],
+           "t"
+          ]
+         ]
+        ],
+        "it1"
+       ]
+      ],
+      "it2"
+     ]
+    ],
+    "cn"
+   ],
+   "ct"
+  ],
+  "c_out_search": 239422,
+  "seconds": 0.0006321249529719353,
+  "tables": 11,
+  "expanded": 42,
+  "created": 224
+ },
+ "23a": {
+  "plan": [
+   "k",
+   [
+    [
+     [
+      [
+       "mc",
+       [
+        [
+         "kt",
+         [
+          [
+           [
+            "mi",
+            "cc"
+           ],
+           "cct1"
+          ],
+          "t"
+         ]
+        ],
+        "it1"
+       ]
+      ],
+      "ct"
+     ],
+     "cn"
+    ],
+    "mk"
+   ]
+  ],
+  "c_out_search": 1315,
+  "seconds": 0.0011157919652760029,
+  "tables": 11,
+  "expanded": 90,
+  "created": 327
+ },
+ "23b": {
+  "plan": [
+   "k",
+   [
+    [
+     [
+      [
+       "mc",
+       [
+        [
+         "kt",
+         [
+          [
+           [
+            "mi",
+            "cc"
+           ],
+           "cct1"
+          ],
+          "t"
+         ]
+        ],
+        "it1"
+       ]
+      ],
+      "ct"
+     ],
+     "cn"
+    ],
+    "mk"
+   ]
+  ],
+  "c_out_search": 711,
+  "seconds": 0.001220499980263412,
+  "tables": 11,
+  "expanded": 108,
+  "created": 351
+ },
+ "23c": {
+  "plan": [
+   "k",
+   [
+    [
+     [
+      [
+       "mc",
+       [
+        [
+         "kt",
+         [
+          [
+           [
+            "mi",
+            "cc"
+           ],
+           "cct1"
+          ],
+          "t"
+         ]
+        ],
+        "it1"
+       ]
+      ],
+      "ct"
+     ],
+     "cn"
+    ],
+    "mk"
+   ]
+  ],
+  "c_out_search": 1341,
+  "seconds": 0.0010629169992171228,
+  "tables": 11,
+  "expanded": 91,
+  "created": 329
+ },
+ "24a": {
+  "plan": [
+   [
+    [
+     "mc",
+     [
+      [
+       "mi",
+       [
+        [
+         [
+          "k",
+          [
+           [
+            [
+             "ci",
+             "n"
+            ],
+            "t"
+           ],
+           "mk"
+          ]
+         ],
+         "chn"
+        ],
+        "rt"
+       ]
+      ],
+      "it"
+     ]
+    ],
+    "cn"
+   ],
+   "an"
+  ],
+  "c_out_search": 11900,
+  "seconds": 0.0018826660234481096,
+  "tables": 12,
+  "expanded": 118,
+  "created": 581
+ },
+ "24b": {
+  "plan": [
+   [
+    [
+     "mi",
+     [
+      "k",
+      [
+       [
+        [
+         [
+          [
+           "ci",
+           [
+            [
+             "mc",
+             "t"
+            ],
+            "cn"
+           ]
+          ],
+          "n"
+         ],
+         "rt"
+        ],
+        "chn"
+       ],
+       "mk"
+      ]
+     ]
+    ],
+    "it"
+   ],
+   "an"
+  ],
+  "c_out_search": 248,
+  "seconds": 0.0029570420156233013,
+  "tables": 12,
+  "expanded": 170,
+  "created": 942
+ },
+ "25a": {
+  "plan": [
+   [
+    [
+     "mi_idx",
+     [
+      [
+       [
+        "ci",
+        [
+         "mi",
+         [
+          "k",
+          "mk"
+         ]
+        ]
+       ],
+       "n"
+      ],
+      "it1"
+     ]
+    ],
+    "it2"
+   ],
+   "t"
+  ],
+  "c_out_search": 115568,
+  "seconds": 0.0009092909749597311,
+  "tables": 9,
+  "expanded": 71,
+  "created": 301
+ },
+ "25b": {
+  "plan": [
+   "k",
+   [
+    [
+     [
+      [
+       "mi",
+       [
+        [
+         "mi_idx",
+         [
+          "ci",
+          "t"
+         ]
+        ],
+        "it2"
+       ]
+      ],
+      "it1"
+     ],
+     "n"
+    ],
+    "mk"
+   ]
+  ],
+  "c_out_search": 93,
+  "seconds": 0.0005175420083105564,
+  "tables": 9,
+  "expanded": 50,
+  "created": 193
+ },
+ "25c": {
+  "plan": [
+   [
+    "mi",
+    [
+     [
+      [
+       "mi_idx",
+       [
+        [
+         "ci",
+         [
+          "k",
+          "mk"
+         ]
+        ],
+        "n"
+       ]
+      ],
+      "it2"
+     ],
+     "t"
+    ]
+   ],
+   "it1"
+  ],
+  "c_out_search": 313224,
+  "seconds": 0.000727167003788054,
+  "tables": 9,
+  "expanded": 56,
+  "created": 258
+ },
+ "26a": {
+  "plan": [
+   [
+    [
+     "ci",
+     [
+      [
+       [
+        "kt",
+        [
+         [
+          "cc",
+          [
+           [
+            "mi_idx",
+            [
+             "k",
+             "mk"
+            ]
+           ],
+           "t"
+          ]
+         ],
+         "it2"
+        ]
+       ],
+       "cct1"
+      ],
+      "cct2"
+     ]
+    ],
+    "chn"
+   ],
+   "n"
+  ],
+  "c_out_search": 98681,
+  "seconds": 0.002062082989141345,
+  "tables": 12,
+  "expanded": 118,
+  "created": 743
+ },
+ "26b": {
+  "plan": [
+   [
+    [
+     "ci",
+     [
+      [
+       [
+        [
+         "kt",
+         [
+          "cc",
+          [
+           [
+            "mi_idx",
+            [
+             "k",
+             "mk"
+            ]
+           ],
+           "t"
+          ]
+         ]
+        ],
+        "it2"
+       ],
+       "cct1"
+      ],
+      "cct2"
+     ]
+    ],
+    "chn"
+   ],
+   "n"
+  ],
+  "c_out_search": 13900,
+  "seconds": 0.0005550419446080923,
+  "tables": 12,
+  "expanded": 40,
+  "created": 236
+ },
+ "26c": {
+  "plan": [
+   [
+    [
+     "ci",
+     [
+      [
+       [
+        "mi_idx",
+        [
+         [
+          "kt",
+          [
+           [
+            "cc",
+            [
+             "k",
+             "mk"
+            ]
+           ],
+           "t"
+          ]
+         ],
+         "cct1"
+        ]
+       ],
+       "it2"
+      ],
+      "cct2"
+     ]
+    ],
+    "chn"
+   ],
+   "n"
+  ],
+  "c_out_search": 245178,
+  "seconds": 0.002454834000673145,
+  "tables": 12,
+  "expanded": 147,
+  "created": 887
+ },
+ "27a": {
+  "plan": [
+   "mi",
+   [
+    [
+     [
+      "mc",
+      [
+       [
+        "k",
+        [
+         [
+          [
+           [
+            "cc",
+            [
+             "lt",
+             "ml"
+            ]
+           ],
+           "cct2"
+          ],
+          "t"
+         ],
+         "mk"
+        ]
+       ],
+       "cct1"
+      ]
+     ],
+     "cn"
+    ],
+    "ct"
+   ]
+  ],
+  "c_out_search": 6372,
+  "seconds": 0.002356667013373226,
+  "tables": 12,
+  "expanded": 125,
+  "created": 690
+ },
+ "27b": {
+  "plan": [
+   "mi",
+   [
+    [
+     [
+      "mc",
+      [
+       "k",
+       [
+        [
+         [
+          [
+           "lt",
+           [
+            "cc",
+            [
+             "ml",
+             "t"
+            ]
+           ]
+          ],
+          "cct2"
+         ],
+         "cct1"
+        ],
+        "mk"
+       ]
+      ]
+     ],
+     "cn"
+    ],
+    "ct"
+   ]
+  ],
+  "c_out_search": 1493,
+  "seconds": 0.0018383749993517995,
+  "tables": 12,
+  "expanded": 107,
+  "created": 504
+ },
+ "27c": {
+  "plan": [
+   "mi",
+   [
+    [
+     [
+      "mc",
+      [
+       [
+        [
+         "k",
+         [
+          [
+           [
+            "cc",
+            [
+             "lt",
+             "ml"
+            ]
+           ],
+           "cct1"
+          ],
+          "mk"
+         ]
+        ],
+        "t"
+       ],
+       "cct2"
+      ]
+     ],
+     "cn"
+    ],
+    "ct"
+   ]
+  ],
+  "c_out_search": 7799,
+  "seconds": 0.002153208013623953,
+  "tables": 12,
+  "expanded": 117,
+  "created": 616
+ },
+ "28a": {
+  "plan": [
+   [
+    [
+     "mc",
+     [
+      [
+       "mi_idx",
+       [
+        [
+         "mi",
+         [
+          "kt",
+          [
+           [
+            [
+             "cc",
+             [
+              [
+               "k",
+               "mk"
+              ],
+              "t"
+             ]
+            ],
+            "cct1"
+           ],
+           "cct2"
+          ]
+         ]
+        ],
+        "it1"
+       ]
+      ],
+      "it2"
+     ]
+    ],
+    "cn"
+   ],
+   "ct"
+  ],
+  "c_out_search": 74606,
+  "seconds": 0.0024112919927574694,
+  "tables": 14,
+  "expanded": 121,
+  "created": 747
+ },
+ "28b": {
+  "plan": [
+   [
+    [
+     "mc",
+     [
+      "k",
+      [
+       [
+        [
+         "kt",
+         [
+          [
+           [
+            [
+             "mi_idx",
+             [
+              [
+               "mi",
+               "cc"
+              ],
+              "t"
+             ]
+            ],
+            "cct1"
+           ],
+           "it1"
+          ],
+          "it2"
+         ]
+        ],
+        "cct2"
+       ],
+       "mk"
+      ]
+     ]
+    ],
+    "cn"
+   ],
+   "ct"
+  ],
+  "c_out_search": 24275,
+  "seconds": 0.0029408339760266244,
+  "tables": 14,
+  "expanded": 154,
+  "created": 788
+ },
+ "28c": {
+  "plan": [
+   [
+    [
+     "mc",
+     [
+      [
+       "mi_idx",
+       [
+        [
+         "mi",
+         [
+          "kt",
+          [
+           [
+            [
+             "cc",
+             [
+              [
+               "k",
+               "mk"
+              ],
+              "t"
+             ]
+            ],
+            "cct2"
+           ],
+           "cct1"
+          ]
+         ]
+        ],
+        "it1"
+       ]
+      ],
+      "it2"
+     ]
+    ],
+    "cn"
+   ],
+   "ct"
+  ],
+  "c_out_search": 82308,
+  "seconds": 0.0046563750365749,
+  "tables": 14,
+  "expanded": 208,
+  "created": 1338
+ },
+ "29b": {
+  "plan": [
+   [
+    [
+     "mc",
+     [
+      "it3",
+      [
+       "pi",
+       [
+        "k",
+        [
+         [
+          [
+           [
+            [
+             "ci",
+             [
+              [
+               [
+                [
+                 "mi",
+                 [
+                  "cc",
+                  "t"
+                 ]
+                ],
+                "it"
+               ],
+               "cct1"
+              ],
+              "cct2"
+             ]
+            ],
+            "chn"
+           ],
+           "rt"
+          ],
+          "n"
+         ],
+         "mk"
+        ]
+       ]
+      ]
+     ]
+    ],
+    "cn"
+   ],
+   "an"
+  ],
+  "c_out_search": 361,
+  "seconds": 0.22827500000130385,
+  "tables": 17,
+  "expanded": 6309,
+  "created": 39778
+ },
+ "30a": {
+  "plan": [
+   "k",
+   [
+    [
+     [
+      "mi_idx",
+      [
+       [
+        [
+         [
+          "ci",
+          [
+           [
+            [
+             "mi",
+             "cc"
+            ],
+            "t"
+           ],
+           "cct2"
+          ]
+         ],
+         "n"
+        ],
+        "cct1"
+       ],
+       "it1"
+      ]
+     ],
+     "it2"
+    ],
+    "mk"
+   ]
+  ],
+  "c_out_search": 53773,
+  "seconds": 0.0030132500105537474,
+  "tables": 12,
+  "expanded": 165,
+  "created": 945
+ },
+ "30b": {
+  "plan": [
+   [
+    "ci",
+    [
+     [
+      "mi",
+      [
+       "k",
+       [
+        [
+         [
+          "mi_idx",
+          [
+           [
+            [
+             "cc",
+             "t"
+            ],
+            "cct2"
+           ],
+           "cct1"
+          ]
+         ],
+         "it2"
+        ],
+        "mk"
+       ]
+      ]
+     ],
+     "it1"
+    ]
+   ],
+   "n"
+  ],
+  "c_out_search": 419,
+  "seconds": 0.0029254999826662242,
+  "tables": 12,
+  "expanded": 166,
+  "created": 887
+ },
+ "30c": {
+  "plan": [
+   [
+    [
+     [
+      "mi_idx",
+      [
+       [
+        "mi",
+        [
+         [
+          [
+           "ci",
+           [
+            "cc",
+            "cct2"
+           ]
+          ],
+          "n"
+         ],
+         "cct1"
+        ]
+       ],
+       "it1"
+      ]
+     ],
+     "it2"
+    ],
+    "t"
+   ],
+   [
+    "k",
+    "mk"
+   ]
+  ],
+  "c_out_search": 171585,
+  "seconds": 0.0060208329814486206,
+  "tables": 12,
+  "expanded": 302,
+  "created": 1800
+ },
+ "31a": {
+  "plan": [
+   "k",
+   [
+    [
+     [
+      [
+       "mi_idx",
+       [
+        [
+         [
+          "ci",
+          [
+           "mi",
+           [
+            "mc",
+            "cn"
+           ]
+          ]
+         ],
+         "n"
+        ],
+        "it1"
+       ]
+      ],
+      "it2"
+     ],
+     "t"
+    ],
+    "mk"
+   ]
+  ],
+  "c_out_search": 54816,
+  "seconds": 0.0012750829919241369,
+  "tables": 11,
+  "expanded": 70,
+  "created": 435
+ },
+ "31b": {
+  "plan": [
+   [
+    "ci",
+    [
+     [
+      "mi",
+      [
+       "k",
+       [
+        [
+         [
+          "mi_idx",
+          [
+           [
+            "mc",
+            "t"
+           ],
+           "cn"
+          ]
+         ],
+         "it2"
+        ],
+        "mk"
+       ]
+      ]
+     ],
+     "it1"
+    ]
+   ],
+   "n"
+  ],
+  "c_out_search": 1237,
+  "seconds": 0.0037341249990276992,
+  "tables": 11,
+  "expanded": 205,
+  "created": 1133
+ },
+ "31c": {
+  "plan": [
+   [
+    "mi",
+    [
+     "k",
+     [
+      [
+       [
+        [
+         [
+          "mi_idx",
+          [
+           "ci",
+           [
+            "mc",
+            "cn"
+           ]
+          ]
+         ],
+         "it2"
+        ],
+        "t"
+       ],
+       "n"
+      ],
+      "mk"
+     ]
+    ]
+   ],
+   "it1"
+  ],
+  "c_out_search": 86079,
+  "seconds": 0.0021097080316394567,
+  "tables": 11,
+  "expanded": 119,
+  "created": 663
+ },
+ "32a": {
+  "plan": [
+   [
+    "t1",
+    [
+     "lt",
+     [
+      "ml",
+      [
+       "k",
+       "mk"
+      ]
+     ]
+    ]
+   ],
+   "t2"
+  ],
+  "c_out_search": 1,
+  "seconds": 5.34169957973063e-05,
+  "tables": 6,
+  "expanded": 9,
+  "created": 18
+ },
+ "32b": {
+  "plan": [
+   [
+    "t1",
+    [
+     "lt",
+     [
+      "ml",
+      [
+       "k",
+       "mk"
+      ]
+     ]
+    ]
+   ],
+   "t2"
+  ],
+  "c_out_search": 59392,
+  "seconds": 6.333296187222004e-05,
+  "tables": 6,
+  "expanded": 12,
+  "created": 26
+ },
+ "33a": {
+  "plan": [
+   [
+    "mc2",
+    [
+     "it1",
+     [
+      [
+       "kt1",
+       [
+        "t1",
+        [
+         "cn1",
+         [
+          [
+           "it2",
+           [
+            "mi_idx2",
+            [
+             "kt2",
+             [
+              [
+               "lt",
+               "ml"
+              ],
+              "t2"
+             ]
+            ]
+           ]
+          ],
+          "mc1"
+         ]
+        ]
+       ]
+      ],
+      "mi_idx1"
+     ]
+    ]
+   ],
+   "cn2"
+  ],
+  "c_out_search": 2826,
+  "seconds": 0.0007765420014038682,
+  "tables": 14,
+  "expanded": 46,
+  "created": 264
+ },
+ "33b": {
+  "plan": [
+   [
+    "mc2",
+    [
+     "it1",
+     [
+      [
+       "kt1",
+       [
+        "t1",
+        [
+         "cn1",
+         [
+          [
+           "it2",
+           [
+            "mi_idx2",
+            [
+             "kt2",
+             [
+              "lt",
+              [
+               "ml",
+               "t2"
+              ]
+             ]
+            ]
+           ]
+          ],
+          "mc1"
+         ]
+        ]
+       ]
+      ],
+      "mi_idx1"
+     ]
+    ]
+   ],
+   "cn2"
+  ],
+  "c_out_search": 1152,
+  "seconds": 0.0011398750357329845,
+  "tables": 14,
+  "expanded": 56,
+  "created": 338
+ },
+ "33c": {
+  "plan": [
+   [
+    "mc2",
+    [
+     "cn1",
+     [
+      "mc1",
+      [
+       "kt1",
+       [
+        "t1",
+        [
+         "it1",
+         [
+          [
+           "kt2",
+           [
+            "it2",
+            [
+             "mi_idx2",
+             [
+              [
+               "lt",
+               "ml"
+              ],
+              "t2"
+             ]
+            ]
+           ]
+          ],
+          "mi_idx1"
+         ]
+        ]
+       ]
+      ]
+     ]
+    ]
+   ],
+   "cn2"
+  ],
+  "c_out_search": 5021,
+  "seconds": 0.00166470801923424,
+  "tables": 14,
+  "expanded": 121,
+  "created": 506
+ }
+}

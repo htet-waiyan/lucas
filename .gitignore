@@ -1,0 +1,24 @@
+# Environment
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+
+# Downloaded: scripts/download_job.sh (IMDb CSVs live outside the repo: scripts/download_imdb.sh)
+data/join_order_benchmark/
+
+# Generated: scripts/generate_training_data.sh
+# (join_graph.json, feature_spec.json and sample_ids.json ARE tracked: they fix the model inputs)
+data/synthetic_query/*.jsonl
+data/synthetic_query/*.log
+data/synthetic_query/value_pools.json
+
+# Generated: scripts/collect_baseline.sh (results/ IS tracked: small, used in the report)
+baseline/explain/
+baseline/cards/
+baseline/count_status/
+baseline/pg_plans/
+baseline/logs/
+
+# Backups of slow-to-rebuild data (keep a copy outside git)
+backups/

@@ -1,0 +1,451 @@
+{
+  "tables": [
+    "aka_name",
+    "aka_title",
+    "cast_info",
+    "char_name",
+    "comp_cast_type",
+    "company_name",
+    "company_type",
+    "complete_cast",
+    "info_type",
+    "keyword",
+    "kind_type",
+    "link_type",
+    "movie_companies",
+    "movie_info",
+    "movie_info_idx",
+    "movie_keyword",
+    "movie_link",
+    "name",
+    "person_info",
+    "role_type",
+    "title"
+  ],
+  "edges": [
+    {
+      "table_a": "aka_name",
+      "col_a": "person_id",
+      "table_b": "cast_info",
+      "col_b": "person_id",
+      "queries": 24,
+      "written": true
+    },
+    {
+      "table_a": "aka_name",
+      "col_a": "person_id",
+      "table_b": "name",
+      "col_b": "id",
+      "queries": 24,
+      "written": true
+    },
+    {
+      "table_a": "aka_name",
+      "col_a": "person_id",
+      "table_b": "person_info",
+      "col_b": "person_id",
+      "queries": 6,
+      "written": true
+    },
+    {
+      "table_a": "aka_title",
+      "col_a": "movie_id",
+      "table_b": "movie_companies",
+      "col_b": "movie_id",
+      "queries": 4,
+      "written": true
+    },
+    {
+      "table_a": "aka_title",
+      "col_a": "movie_id",
+      "table_b": "movie_info",
+      "col_b": "movie_id",
+      "queries": 4,
+      "written": true
+    },
+    {
+      "table_a": "aka_title",
+      "col_a": "movie_id",
+      "table_b": "movie_keyword",
+      "col_b": "movie_id",
+      "queries": 4,
+      "written": true
+    },
+    {
+      "table_a": "aka_title",
+      "col_a": "movie_id",
+      "table_b": "title",
+      "col_b": "id",
+      "queries": 4,
+      "written": true
+    },
+    {
+      "table_a": "cast_info",
+      "col_a": "person_role_id",
+      "table_b": "char_name",
+      "col_b": "id",
+      "queries": 22,
+      "written": true
+    },
+    {
+      "table_a": "cast_info",
+      "col_a": "movie_id",
+      "table_b": "complete_cast",
+      "col_b": "movie_id",
+      "queries": 12,
+      "written": true
+    },
+    {
+      "table_a": "cast_info",
+      "col_a": "movie_id",
+      "table_b": "movie_companies",
+      "col_b": "movie_id",
+      "queries": 33,
+      "written": true
+    },
+    {
+      "table_a": "cast_info",
+      "col_a": "movie_id",
+      "table_b": "movie_info",
+      "col_b": "movie_id",
+      "queries": 21,
+      "written": true
+    },
+    {
+      "table_a": "cast_info",
+      "col_a": "movie_id",
+      "table_b": "movie_info_idx",
+      "col_b": "movie_id",
+      "queries": 15,
+      "written": true
+    },
+    {
+      "table_a": "cast_info",
+      "col_a": "movie_id",
+      "table_b": "movie_keyword",
+      "col_b": "movie_id",
+      "queries": 36,
+      "written": true
+    },
+    {
+      "table_a": "cast_info",
+      "col_a": "movie_id",
+      "table_b": "movie_link",
+      "col_b": "linked_movie_id",
+      "queries": 3,
+      "written": true
+    },
+    {
+      "table_a": "cast_info",
+      "col_a": "person_id",
+      "table_b": "name",
+      "col_b": "id",
+      "queries": 54,
+      "written": true
+    },
+    {
+      "table_a": "cast_info",
+      "col_a": "person_id",
+      "table_b": "person_info",
+      "col_b": "person_id",
+      "queries": 6,
+      "written": true
+    },
+    {
+      "table_a": "cast_info",
+      "col_a": "role_id",
+      "table_b": "role_type",
+      "col_b": "id",
+      "queries": 20,
+      "written": true
+    },
+    {
+      "table_a": "cast_info",
+      "col_a": "movie_id",
+      "table_b": "title",
+      "col_b": "id",
+      "queries": 57,
+      "written": true
+    },
+    {
+      "table_a": "comp_cast_type",
+      "col_a": "id",
+      "table_b": "complete_cast",
+      "col_b": "status_id",
+      "queries": 21,
+      "written": true
+    },
+    {
+      "table_a": "comp_cast_type",
+      "col_a": "id",
+      "table_b": "complete_cast",
+      "col_b": "subject_id",
+      "queries": 18,
+      "written": true
+    },
+    {
+      "table_a": "company_name",
+      "col_a": "id",
+      "table_b": "movie_companies",
+      "col_b": "company_id",
+      "queries": 71,
+      "written": true
+    },
+    {
+      "table_a": "company_type",
+      "col_a": "id",
+      "table_b": "movie_companies",
+      "col_b": "company_type_id",
+      "queries": 41,
+      "written": true
+    },
+    {
+      "table_a": "complete_cast",
+      "col_a": "movie_id",
+      "table_b": "movie_companies",
+      "col_b": "movie_id",
+      "queries": 12,
+      "written": true
+    },
+    {
+      "table_a": "complete_cast",
+      "col_a": "movie_id",
+      "table_b": "movie_info",
+      "col_b": "movie_id",
+      "queries": 15,
+      "written": true
+    },
+    {
+      "table_a": "complete_cast",
+      "col_a": "movie_id",
+      "table_b": "movie_info_idx",
+      "col_b": "movie_id",
+      "queries": 9,
+      "written": true
+    },
+    {
+      "table_a": "complete_cast",
+      "col_a": "movie_id",
+      "table_b": "movie_keyword",
+      "col_b": "movie_id",
+      "queries": 21,
+      "written": true
+    },
+    {
+      "table_a": "complete_cast",
+      "col_a": "movie_id",
+      "table_b": "movie_link",
+      "col_b": "movie_id",
+      "queries": 3,
+      "written": true
+    },
+    {
+      "table_a": "complete_cast",
+      "col_a": "movie_id",
+      "table_b": "title",
+      "col_b": "id",
+      "queries": 21,
+      "written": true
+    },
+    {
+      "table_a": "info_type",
+      "col_a": "id",
+      "table_b": "movie_info",
+      "col_b": "info_type_id",
+      "queries": 48,
+      "written": true
+    },
+    {
+      "table_a": "info_type",
+      "col_a": "id",
+      "table_b": "movie_info_idx",
+      "col_b": "info_type_id",
+      "queries": 42,
+      "written": true
+    },
+    {
+      "table_a": "info_type",
+      "col_a": "id",
+      "table_b": "person_info",
+      "col_b": "info_type_id",
+      "queries": 6,
+      "written": true
+    },
+    {
+      "table_a": "keyword",
+      "col_a": "id",
+      "table_b": "movie_keyword",
+      "col_b": "keyword_id",
+      "queries": 75,
+      "written": true
+    },
+    {
+      "table_a": "kind_type",
+      "col_a": "id",
+      "table_b": "title",
+      "col_b": "kind_id",
+      "queries": 26,
+      "written": true
+    },
+    {
+      "table_a": "link_type",
+      "col_a": "id",
+      "table_b": "movie_link",
+      "col_b": "link_type_id",
+      "queries": 18,
+      "written": true
+    },
+    {
+      "table_a": "movie_companies",
+      "col_a": "movie_id",
+      "table_b": "movie_info",
+      "col_b": "movie_id",
+      "queries": 42,
+      "written": true
+    },
+    {
+      "table_a": "movie_companies",
+      "col_a": "movie_id",
+      "table_b": "movie_info_idx",
+      "col_b": "movie_id",
+      "queries": 24,
+      "written": true
+    },
+    {
+      "table_a": "movie_companies",
+      "col_a": "movie_id",
+      "table_b": "movie_keyword",
+      "col_b": "movie_id",
+      "queries": 46,
+      "written": true
+    },
+    {
+      "table_a": "movie_companies",
+      "col_a": "movie_id",
+      "table_b": "movie_link",
+      "col_b": "linked_movie_id",
+      "queries": 3,
+      "written": true
+    },
+    {
+      "table_a": "movie_companies",
+      "col_a": "movie_id",
+      "table_b": "movie_link",
+      "col_b": "movie_id",
+      "queries": 13,
+      "written": true
+    },
+    {
+      "table_a": "movie_companies",
+      "col_a": "movie_id",
+      "table_b": "title",
+      "col_b": "id",
+      "queries": 78,
+      "written": true
+    },
+    {
+      "table_a": "movie_info",
+      "col_a": "movie_id",
+      "table_b": "movie_info_idx",
+      "col_b": "movie_id",
+      "queries": 29,
+      "written": true
+    },
+    {
+      "table_a": "movie_info",
+      "col_a": "movie_id",
+      "table_b": "movie_keyword",
+      "col_b": "movie_id",
+      "queries": 40,
+      "written": true
+    },
+    {
+      "table_a": "movie_info",
+      "col_a": "movie_id",
+      "table_b": "movie_link",
+      "col_b": "movie_id",
+      "queries": 6,
+      "written": true
+    },
+    {
+      "table_a": "movie_info",
+      "col_a": "movie_id",
+      "table_b": "title",
+      "col_b": "id",
+      "queries": 57,
+      "written": true
+    },
+    {
+      "table_a": "movie_info_idx",
+      "col_a": "movie_id",
+      "table_b": "movie_keyword",
+      "col_b": "movie_id",
+      "queries": 25,
+      "written": true
+    },
+    {
+      "table_a": "movie_info_idx",
+      "col_a": "movie_id",
+      "table_b": "movie_link",
+      "col_b": "linked_movie_id",
+      "queries": 3,
+      "written": true
+    },
+    {
+      "table_a": "movie_info_idx",
+      "col_a": "movie_id",
+      "table_b": "movie_link",
+      "col_b": "movie_id",
+      "queries": 3,
+      "written": true
+    },
+    {
+      "table_a": "movie_info_idx",
+      "col_a": "movie_id",
+      "table_b": "title",
+      "col_b": "id",
+      "queries": 42,
+      "written": true
+    },
+    {
+      "table_a": "movie_keyword",
+      "col_a": "movie_id",
+      "table_b": "movie_link",
+      "col_b": "movie_id",
+      "queries": 12,
+      "written": true
+    },
+    {
+      "table_a": "movie_keyword",
+      "col_a": "movie_id",
+      "table_b": "title",
+      "col_b": "id",
+      "queries": 75,
+      "written": true
+    },
+    {
+      "table_a": "movie_link",
+      "col_a": "linked_movie_id",
+      "table_b": "title",
+      "col_b": "id",
+      "queries": 8,
+      "written": true
+    },
+    {
+      "table_a": "movie_link",
+      "col_a": "movie_id",
+      "table_b": "title",
+      "col_b": "id",
+      "queries": 15,
+      "written": true
+    },
+    {
+      "table_a": "name",
+      "col_a": "id",
+      "table_b": "person_info",
+      "col_b": "person_id",
+      "queries": 6,
+      "written": true
+    }
+  ]
+}
