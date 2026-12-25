@@ -1,4 +1,4 @@
-# AIML589: LUCAS
+# LUCAS
 
 **LUCAS** (Learned Uncertainty-aware Cardinality A* Search): join order
 optimisation with a learned cardinality estimator (MSCN-style) whose
